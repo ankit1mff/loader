@@ -1,0 +1,24 @@
+body{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    
+
+}
+.loader{
+    height: 100px;
+    width: 100px;
+     border: 20px dashed rgb(117, 119, 238);
+    border-top: 20px dashed rgb(199, 237, 59);
+     border-radius: 50%;
+     animation: spin 3s ease-in 0s infinite normal;
+}
+@keyframes spin {
+    form {
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
